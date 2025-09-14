@@ -1,0 +1,87 @@
+/* ProfilePage Styles */
+.profile-page {
+  min-height: 100vh;
+  background: var(--bg-light);
+  padding-top: 80px; /* Account for fixed header */
+}
+
+.profile-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.profile-header h1 {
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.profile-header p {
+  color: var(--text-light);
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+.profile-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.profile-error {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+}
+
+.profile-error h2 {
+  color: var(--text-color);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.profile-error p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 1rem;
+  }
+  
+  .profile-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .profile-header p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-page {
+    padding-top: 60px;
+  }
+  
+  .profile-container {
+    padding: 0.5rem;
+  }
+  
+  .profile-header {
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+  }
+}
